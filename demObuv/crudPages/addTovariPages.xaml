@@ -1,0 +1,48 @@
+﻿<Page x:Class="demObuv.crudPages.addTovariPages"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:demObuv.crudPages"
+      mc:Ignorable="d" 
+      MinHeight="950" MinWidth="1400" Background="white"
+      Title="addTovariPages">
+
+    <Grid>
+        <ScrollViewer HorizontalScrollBarVisibility="Hidden" Height="600">
+            <StackPanel HorizontalAlignment="Center" VerticalAlignment="Center" Height="920" Width="350" Background="#7FFF00">
+            <TextBlock Text="Артикль" FontSize="20" FontFamily="Times New Roman" Margin="10"/>
+            <TextBox x:Name="tbArtikl" FontSize="20" FontFamily="Times New Roman" Margin="10"/>
+
+            <TextBlock Text="Название товара" FontSize="20" FontFamily="Times New Roman" Margin="10"/>
+            <TextBox x:Name="tbNazvanie" FontSize="20" FontFamily="Times New Roman" Margin="10"/>
+
+            <TextBlock Text="Единица измернеия" FontSize="20" FontFamily="Times New Roman" Margin="10"/>
+            <TextBox x:Name="tbIzmerenie" FontSize="20" FontFamily="Times New Roman" Margin="10"/>
+
+            <TextBlock Text="Цена" FontSize="20" FontFamily="Times New Roman" Margin="10"/>
+            <TextBox x:Name="tbCena" FontSize="20" FontFamily="Times New Roman" Margin="10"/>
+
+            <TextBlock Text="Скидка" FontSize="20" FontFamily="Times New Roman" Margin="10"/>
+            <TextBox x:Name="tbSkidka" FontSize="20" FontFamily="Times New Roman" Margin="10"/>
+
+            <TextBlock Text="Колличество на складе" FontSize="25" FontFamily="Times New Roman" Margin="10"/>
+            <TextBox x:Name="tbKolichestvo" FontSize="20" FontFamily="Times New Roman" Margin="10"/>
+
+            <TextBlock Text="Описание товара" FontSize="20" FontFamily="Times New Roman" Margin="10"/>
+            <TextBox x:Name="tbOpisnie" FontSize="20" FontFamily="Times New Roman" Margin="10"/>
+
+            <TextBlock Text="Поставщик" FontSize="20" FontFamily="Times New Roman" Margin="10"/>
+            <ComboBox x:Name="cbPostvka" FontFamily="Times New Roman" SelectedValuePath="Postavshik" DisplayMemberPath="NazvaniePostavshika" Margin="10"/>
+
+            <TextBlock Text="Производитель" FontSize="20" FontFamily="Times New Roman" Margin="10"/>
+            <ComboBox x:Name="cbProizvoditel" FontFamily="Times New Roman" SelectedValuePath="Proizvoditel" DisplayMemberPath="NazvanieProizvoditelya" Margin="10"/>
+
+            <TextBlock Text="Котегория товара" FontSize="20" FontFamily="Times New Roman" Margin="10"/>
+            <ComboBox x:Name="cbKategoriya" FontFamily="Times New Roman" SelectedValuePath="KategoriyaTovara1" DisplayMemberPath="NazvanieCategorii" Margin="10"/>
+
+            <Button Content="Добавить" Click="addBtn" FontFamily="Times New Roman" FontSize="25" Margin="10" Background="#00FA9A"/>
+        </StackPanel>
+        </ScrollViewer>
+    </Grid>
+</Page>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="6b0d60b31f604f6b9a6e3cbcdd3152db" Name="Diagram1">
+        <EntityTypeShape EntityType="demObuvModel.KategoriyaTovara" Width="1.5" PointX="0.75" PointY="11" IsExpanded="true" />
+        <EntityTypeShape EntityType="demObuvModel.Polzovatel" Width="1.5" PointX="3" PointY="1.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="demObuvModel.Postavshik" Width="1.5" PointX="0.75" PointY="13.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="demObuvModel.Proizvoditel" Width="1.5" PointX="0.75" PointY="15.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="demObuvModel.PunktVidachi" Width="1.5" PointX="3" PointY="5.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="demObuvModel.Roli" Width="1.5" PointX="0.75" PointY="2" IsExpanded="true" />
+        <EntityTypeShape EntityType="demObuvModel.StatusZakaza" Width="1.5" PointX="3" PointY="8.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="demObuvModel.sysdiagrams" Width="1.5" PointX="5.75" PointY="5.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="demObuvModel.Tovari" Width="1.5" PointX="3" PointY="12" IsExpanded="true" />
+        <EntityTypeShape EntityType="demObuvModel.Zakazi" Width="1.5" PointX="5.25" PointY="1" IsExpanded="true" />
+        <AssociationConnector Association="demObuvModel.FK_Tovari_KategoriyaTovara" ManuallyRouted="false" />
+        <AssociationConnector Association="demObuvModel.FK_Polzovatel_Roli" ManuallyRouted="false" />
+        <AssociationConnector Association="demObuvModel.FK_Zakazi_Polzovatel" ManuallyRouted="false" />
+        <AssociationConnector Association="demObuvModel.FK_Tovari_Postavshik" ManuallyRouted="false" />
+        <AssociationConnector Association="demObuvModel.FK_Tovari_Proizvoditel" ManuallyRouted="false" />
+        <AssociationConnector Association="demObuvModel.FK_Zakazi_PunktVidachi" ManuallyRouted="false" />
+        <AssociationConnector Association="demObuvModel.FK_Zakazi_StatusZakaza" ManuallyRouted="false" />
+        <AssociationConnector Association="demObuvModel.FK_Zakazi_Tovari" ManuallyRouted="false" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>
